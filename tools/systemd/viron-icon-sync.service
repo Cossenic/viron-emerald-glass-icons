@@ -1,0 +1,5 @@
+[Unit]
+Description=Theme newly installed applications with Viron Emerald Glass
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/icons/Viron-Emerald-Glass/tools/viron-icon-sync --theme-dir %h/.local/share/icons/Viron-Emerald-Glass

@@ -1,0 +1,21 @@
+{
+  "name": "Viron Emerald Glass",
+  "version": "2.0",
+  "theme_directory": "Viron-Emerald-Glass",
+  "description": "Translucent glass squircle icon theme for Viron OS and KDE Plasma covering the complete Breeze vocabulary",
+  "design_language": {
+    "application_silhouette": "superellipse squircle (exponent 5)",
+    "material": "translucent backlit glass with gloss dome, floor reflection and rim light",
+    "lighting": "upper-left key light, lower backlight",
+    "symbols": "engraved-light glyphs (Lucide, ISC) on tiles; recolourable line glyphs for toolbars and status",
+    "palette": "17 hue-derived palettes with Viron emerald and turquoise accents"
+  },
+  "counts": {
+    "icon_names": 9444,
+    "svg_masters": 1426,
+    "png_exports": 2826,
+    "breeze_vocabulary_coverage": "7195/7195"
+  },
+  "renderer_notes": "Designed for Qt SVG: gradients and opacity only, no filters, masks or clip-paths.",
+  "auto_theming": "tools/viron-icon-sync generates icons for installed applications the theme does not name"
+}
